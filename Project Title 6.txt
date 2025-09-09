@@ -1,0 +1,35 @@
+Project Title 6 : Customer Segmentation Analysis using K-Means Clustering
+Project Goal: To perform unsupervised customer segmentation on the "Mall Customers" dataset, identifying distinct customer groups based on their spending habits and demographic information. This project aims to demonstrate proficiency in applying K-Means clustering, evaluating clustering performance, and visualizing the resulting segments.
+Objectives:
+1. Dataset Acquisition and Preparation:
+o Acquire and load the "Mall Customers" dataset.
+o Perform necessary initial data cleaning and feature selection to prepare the dataset for clustering, ensuring only relevant numerical features are utilized. This may include handling categorical data if applicable (e.g., gender, if used in clustering).
+2. K-Means Clustering Implementation and Optimization:
+o Apply the K-Means clustering algorithm to segment the customer data.
+o Determine the optimal number of clusters (k) using two distinct evaluation methods:
+ Elbow Method: Plot the sum of squared distances (inertia) for various values of k and identify the "elbow point."
+ Silhouette Score: Calculate and plot the silhouette score for different values of k, aiming to identify the k that yields the highest score.
+3. Cluster Analysis and Visualization:
+o Train the K-Means model with the optimal number of clusters identified from the evaluation methods.
+o Assign each customer to their respective cluster.
+o Visualize the resulting customer segments. This visualization should be presented in a 2D or 3D scatter plot (depending on the number of features used for clustering), with each cluster distinctly color-coded. Relevant features should be chosen for the axes to highlight the separation of clusters.
+Tools/Libraries:
+• Python 3.x
+• Pandas (for data manipulation)
+• Scikit-learn (for clustering: KMeans, and metrics: silhouette_score)
+• Matplotlib (for plotting)
+• Seaborn (for enhanced visualizations)
+• Numpy (for numerical operations, if needed)
+Deliverables:
+• A well-structured and commented Python script (.py or .ipynb) containing all steps from data loading to clustering, evaluation, and visualization.
+• Plots for both the Elbow Method and Silhouette Score to justify the chosen number of clusters.
+• A high-resolution image file (e.g., .png) of the 2D or 3D cluster visualization, clearly showing the segmented customer groups.
+• A brief markdown or documentation section providing:
+o The rationale for the selected optimal number of clusters.
+o An interpretation of the characteristics of each identified customer segment based on the features.
+Success Criteria:
+• K-Means clustering is successfully applied to the dataset.
+• Both the Elbow Method and Silhouette Score are correctly implemented and their results presented.
+• A justified optimal number of clusters is determined.
+• The clusters are effectively visualized in a 2D or 3D space, demonstrating clear separation.
+• The code is clean, well-documented, and reproducible.
